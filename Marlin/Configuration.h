@@ -724,9 +724,9 @@
     #define DEFAULT_KI_LIST {   1.08,   1.08 }
     #define DEFAULT_KD_LIST { 114.00, 114.00 }
   #else
-    #define DEFAULT_Kp  16.56
-    #define DEFAULT_Ki   1.11
-    #define DEFAULT_Kd  61.61
+    #define DEFAULT_KP  16.56
+    #define DEFAULT_KI   1.11
+    #define DEFAULT_KD  61.61
   #endif
 #else
   #define BANG_MAX 255    // Limit hotend current while in bang-bang mode; 255=full current
@@ -3768,5 +3768,6 @@
 
 // Disable servo with M282 to reduce power consumption, noise, and heat when not in use
 //#define SERVO_DETACH_GCODE
+
 
 
